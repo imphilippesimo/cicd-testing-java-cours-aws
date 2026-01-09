@@ -1,8 +1,9 @@
 spring:
   datasource:
-    url: jdbc:mysql://host.docker.internal:3308/calculator?serverTimezone=UTC
-    username: root
-    password: my-secret-pw
+    url: jdbc:postgresql://localhost:5435/calculator
+    username: postgres
+    password: mysecretpassword
+    driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
@@ -12,4 +13,4 @@ spring:
     change-log: classpath:/db/changelog/db.changelog-uat.yaml
 
 server:
-  port: 9002
+  port: 8888
